@@ -6,3 +6,4 @@ Here is a list of some alternative interfaces to Livestreamer:
 - [livestreamer-ui](https://bitbucket.org/drk4/livestreamer_ui/) - QT based GUI
 - [livestreamerJGUI](https://github.com/0wing/livestreamerJGUI) - Java based GUI
 - [Live-Streamer-Plus](https://github.com/Pwnoz0r/Live-Streamer-Plus) - C# based GUI
+- [livestreamersrv](https://github.com/athoik/livestreamersrv) - Livestreamer helper deamon (for Enigma2)
