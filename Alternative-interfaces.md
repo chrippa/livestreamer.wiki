@@ -8,4 +8,6 @@ Here is a list of some alternative interfaces to Livestreamer:
 - [Live-Streamer-Plus](https://github.com/Pwnoz0r/Live-Streamer-Plus) - C# based GUI
 - [livestreamer-gui](https://github.com/raizer88/livestreamerGui) - Java based GUI
 - [livestreamersrv](https://github.com/athoik/livestreamersrv) - Livestreamer helper deamon (for Enigma2)
-- [alfred2-twitch-streamer](https://github.com/eusi/alfred2-twitch-streamer) - TwitchStreamer (for Alfred2 on Mac)
+- [alfred2-twitch-streamer](https://github.com/eusi/alfred2-twitch-streamer) - TwitchStreamer (for Alfred2 on 
+Mac)
+- [livestreamer_windows_shortcut](https://github.com/rnyberg/livestreamer_windows_shortcut) - Simple windows batch + shortcut for livestreamer
