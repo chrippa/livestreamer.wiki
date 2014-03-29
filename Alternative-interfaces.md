@@ -4,9 +4,12 @@ Here is a list of some alternative interfaces to Livestreamer:
 
 - [livestreamer-curses](https://github.com/gapato/livestreamer-curses) - ncurses interface
 - [livestreamer-ui](https://bitbucket.org/drk4/livestreamer_ui/) - QT based GUI
+- [qLiveStreamer](https://github.com/Hyperz/qLiveStreamer) - another QT based GUI
+- [gLiveStreamer](https://github.com/veridiam/glivestreamer) - GTK+ based GUI
 - [livestreamerJGUI](https://github.com/0wing/livestreamerJGUI) - Java based GUI
 - [Live-Streamer-Plus](https://github.com/Pwnoz0r/Live-Streamer-Plus) - C# based GUI
 - [livestreamer-gui](https://github.com/raizer88/livestreamerGui) - Java based GUI
+- [livestreamer-twitch-gui](https://github.com/bastimeyer/livestreamer-twitch-gui) - node-webkit GUI
 - [livestreamersrv](https://github.com/athoik/livestreamersrv) - Livestreamer helper deamon (for Enigma2)
 - [alfred2-twitch-streamer](https://github.com/eusi/alfred2-twitch-streamer) - TwitchStreamer (for Alfred2 on 
 Mac)
