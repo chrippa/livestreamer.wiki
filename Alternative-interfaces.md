@@ -14,3 +14,4 @@ Here is a list of some alternative interfaces to Livestreamer:
 - [alfred2-twitch-streamer](https://github.com/eusi/alfred2-twitch-streamer) - TwitchStreamer (for Alfred2 on 
 Mac)
 - [livestreamer_windows_shortcut](https://github.com/rnyberg/livestreamer_windows_shortcut) - Simple windows batch + shortcut for livestreamer
+- [Dopestreamer](https://github.com/tvkanters/Dopestreamer) - Java based GUI (made by and for the Dopelives community)
