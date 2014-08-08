@@ -17,3 +17,4 @@ Mac)
 - [Dopestreamer](https://github.com/tvkanters/Dopestreamer) - Java based GUI (made by and for the Dopelives community)
 - [liveStreamerino](https://github.com/Alexalder/liveStreamerino) - Simple and easy to use Java based GUI 
 - [LivestreamerJFXGUI](https://github.com/Plonq/LivestreamerJFXGUI) - A JavaFX8 based GUI
+- [TwitchGrabber](https://github.com/Blackcode1337/TwitchGrabber) - A simple Visual Basic GUI
