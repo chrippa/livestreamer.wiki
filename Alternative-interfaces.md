@@ -16,3 +16,4 @@ Mac)
 - [livestreamer_windows_shortcut](https://github.com/rnyberg/livestreamer_windows_shortcut) - Simple windows batch + shortcut for livestreamer
 - [Dopestreamer](https://github.com/tvkanters/Dopestreamer) - Java based GUI (made by and for the Dopelives community)
 - [liveStreamerino](https://github.com/Alexalder/liveStreamerino) - Simple and easy to use Java based GUI 
+- [LivestreamerJFXGUI](https://github.com/Plonq/LivestreamerJFXGUI) - A JavaFX8 based GUI
