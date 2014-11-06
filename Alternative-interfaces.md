@@ -19,3 +19,4 @@ Mac)
 - [LivestreamerJFXGUI](https://github.com/Plonq/LivestreamerJFXGUI) - A JavaFX8 based GUI
 - [TwitchGrabber](https://github.com/Blackcode1337/TwitchGrabber) - A simple Visual Basic GUI
 - [LivestreamerTwitchGUI](https://github.com/westerwave/livestreamer_twitch_gui) - Java based GUI for Windows
+- [VLClive](https://github.com/sleighsoft/VLClive) - Lua based extension for VLC (Mac/Windows/more to come)
