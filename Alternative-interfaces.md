@@ -20,4 +20,4 @@ Mac)
 - [TwitchGrabber](https://github.com/Blackcode1337/TwitchGrabber) - A simple Visual Basic GUI
 - [LivestreamerGUI](https://github.com/westerwave/livestreamer_twitch_gui) - Java based GUI for Windows
 - [VLClive](https://github.com/sleighsoft/VLClive) - Lua based extension for VLC (Mac/Windows/more to come)
-- [IpTvMyWay](http://iptvmyway.com/) - Windows Interface to stream to Roku ( more boxes soon)
+- [IpTvMyWay](http://iptvmyway.com/) - Windows Gui to stream to Roku ( more boxes soon)
