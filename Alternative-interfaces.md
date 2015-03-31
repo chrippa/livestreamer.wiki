@@ -22,3 +22,4 @@ Mac)
 - [VLClive](https://github.com/sleighsoft/VLClive) - Lua based extension for VLC (Mac/Windows/more to come)
 - [IpTvMyWay](http://iptvmyway.com/) - Windows Gui to stream to Roku ( more boxes soon)
 - [Skadi](https://github.com/s1mpl3x/skadi) - JavaFX8 GUI for twitch streams
+- [LivestreamerQtFront](https://github.com/etheras/livestreamerqtfront) - Qt based GUI (focusing on twitch).
