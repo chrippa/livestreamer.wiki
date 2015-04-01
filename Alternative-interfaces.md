@@ -23,3 +23,4 @@ Mac)
 - [IpTvMyWay](http://iptvmyway.com/) - Windows Gui to stream to Roku ( more boxes soon)
 - [Skadi](https://github.com/s1mpl3x/skadi) - JavaFX8 GUI for twitch streams
 - [LivestreamerQtFront](https://github.com/etheras/livestreamerqtfront) - Qt based GUI (focusing on twitch).
+- [livestreamerTray](https://github.com/warcode/livestreamerTray) - Tray Icon application for Windows
