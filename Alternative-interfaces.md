@@ -26,3 +26,4 @@ Mac)
 - [livestreamerTray](https://github.com/warcode/livestreamerTray) - Tray Icon application for Windows
 - [twitchy-term](https://github.com/Andy-Au/twitchy-term) - Terminal interface for Twitch.tv (Python)
 - [StreamRecorder](https://github.com/Rexee/StreamRecorder) - Web interface for track and record streams
+- [Livestream Monitor](https://github.com/laurencee/Livestream.Monitor) - Windows C# based GUI
