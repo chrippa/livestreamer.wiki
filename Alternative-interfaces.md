@@ -27,3 +27,4 @@ Mac)
 - [twitchy-term](https://github.com/Andy-Au/twitchy-term) - Terminal interface for Twitch.tv (Python)
 - [StreamRecorder](https://github.com/Rexee/StreamRecorder) - Web interface for track and record streams
 - [Livestream Monitor](https://github.com/laurencee/Livestream.Monitor) - Windows C# based GUI
+- [X-StreamLoader](http://xsl.techweb.at/en/) - A small GUI which support all Streams (Visual Basic)
