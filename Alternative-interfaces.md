@@ -18,7 +18,7 @@ Mac)
 - [liveStreamerino](https://github.com/Alexalder/liveStreamerino) - Simple and easy to use Java based GUI 
 - [LivestreamerJFXGUI](https://github.com/Plonq/LivestreamerJFXGUI) - A JavaFX8 based GUI
 - [TwitchGrabber](https://github.com/Blackcode1337/TwitchGrabber) - A simple Visual Basic GUI
-- [LivestreamerGUI](https://github.com/westerwave/livestreamer_twitch_gui) - Java based GUI for Windows
+- [LivestreamerGUI v3](https://github.com/westerwave/livestreamer_twitch_gui) - Java based GUI rebuild with JavaFX
 - [VLClive](https://github.com/sleighsoft/VLClive) - Lua based extension for VLC (Mac/Windows/more to come)
 - [IpTvMyWay](http://iptvmyway.com/) - Windows Gui to stream to Roku ( more boxes soon)
 - [Skadi](https://github.com/s1mpl3x/skadi) - JavaFX8 GUI for twitch streams
