@@ -29,3 +29,5 @@ Mac)
 - [Livestream Monitor](https://github.com/laurencee/Livestream.Monitor) - Windows C# based GUI
 - [X-StreamLoader](http://xsl.techweb.at/en/) - A small GUI which support all Streams (Visual Basic)
 - [livestreamer-launcher](https://github.com/dfkt/livestreamer-launcher) - A Windows CLI launcher (Windows shell)
+- [LivestreamerGUI](https://github.com/WitchDoctorAmI/LivestreamerGUI) - A very simple JavaFX GUI for Livestreamer
+
